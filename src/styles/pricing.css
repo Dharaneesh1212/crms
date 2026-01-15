@@ -1,0 +1,115 @@
+.pricing_head {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.pricing_item {
+  border: 1px solid #e5e7eb;
+  border-radius: var(--radius-lg);
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing_item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+.pricing_featured {
+  border: 2px solid var(--primary);
+  transform: translateY(-12px);
+  position: relative;
+}
+
+.pricing_featured::before {
+  content: "Most Popular";
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary);
+  color: #fff;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: var(--radius-lg);
+  font-weight: 500;
+}
+
+.pricing_item h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.sub_para {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.pricing_item ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  flex-grow: 1;
+}
+
+.pricing_item li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.pricing_item li::before {
+  content: "✓";
+  color: var(--primary);
+  font-weight: bold;
+}
+
+@media (max-width: 992px) {
+  .pricing_item {
+    min-height: auto;
+  }
+
+  .pricing_featured {
+    transform: none;
+  }
+
+  .pricing_item h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 576px) {
+  .pricing_head {
+    font-size: 28px;
+  }
+
+  .pricing_item {
+    padding: 24px;
+    text-align: center;
+  }
+
+  .pricing_item ul {
+    text-align: left;
+    margin-top: 16px;
+  }
+
+  .pricing_item li {
+    justify-content: flex-start;
+  }
+
+  .pricing_featured::before {
+    top: -10px;
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+
+  .pricing_item h2 {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,64 @@
+.hero_component {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 90vh;
+  padding: 0px 30px;
+  gap: 50px;
+}
+
+.hero_content {
+  width: 50%;
+}
+
+.hero_image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+}
+
+.hero_img {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+.hero_head {
+  color: var(--primary);
+}
+
+.hero_buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero_key_points {
+  display: flex;
+  gap: 20px;
+}
+
+.hero_check {
+  color: var(--primary);
+}
+
+@media (max-width: 800px) {
+  .hero_component {
+    flex-direction: column;
+    height: 100%;
+    text-align: center;
+    margin-top: 3px;
+  }
+
+  .hero_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero_image {
+    width: 100%;
+  }
+}
